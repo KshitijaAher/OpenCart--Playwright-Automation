@@ -1,0 +1,11 @@
+Exception occurred while clicking 'Register': Error: locator.click: Error: strict mode violation: locator('a:has-text("Register")') resolved to 2 elements:
+    1) <a href="https://www.opencart.com/index.php?route=account/register">Register</a> aka getByText('Register').first()
+    2) <a class="btn btn-black navbar-btn" href="https://www.opencart.com/index.php?route=account/register">Register</a> aka getByRole('link', { name: 'Register' })
+
+Call log:
+  - waiting for locator('a:has-text("Register")')
+
+excpection occured while clicking my sccount: Error: locator.click: Test ended.
+Call log:
+  - waiting for locator('span:has-text("My Account")')
+
